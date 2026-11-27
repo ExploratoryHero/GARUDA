@@ -28,5 +28,3 @@ Fully AI-generated tailplane master plug.
 The curvature analysis no longer reveals any significant irregularities either.
 
 Technically, I already have suitable tailplanes... but you start small before tackling the big and expensive thing.
-
-The CAD files for the master plugs and the AI prompts will eventually be available on GitHub.
