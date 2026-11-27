@@ -19,7 +19,6 @@ After numerous iterations, I've now reached a point where I'm seriously consider
 <img width="1289" height="406" alt="grafik" src="https://github.com/user-attachments/assets/92f4c242-03fe-49bb-b057-60ae3d2435c8" />
 The PC2 input data. Essentially nothing more than what I've always sent to my mould-making wizard. My airfoil has been thickened to 8.3% at the root so that a JR servo connector fits vertically into the root section. :)
 
-<img width="1222" height="527" alt="grafik" src="https://github.com/user-attachments/assets/0fc3fdae-402c-4817-9ad3-99fe099596b9" />
 <img width="1215" height="527" alt="grafik" src="https://github.com/user-attachments/assets/440fa6a9-beb1-405f-a2da-103b7f2fda3e" />
 Fully AI-generated tailplane master plug.
 
