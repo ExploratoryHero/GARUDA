@@ -99,12 +99,11 @@ You don't have to be a programmer. But you do need to know what you want to buil
 
 The PC2 project and airfoil data are already on GitHub. The generated modelling commands, CAD data, prompts and documented workflow will be published there as well:
 
-- [GARUDA project](https://github.com/ExploratoryHero/GARUDA)
 - [PlanformCreator2](https://github.com/jxjo/PlanformCreator2)
 
 I hope this encourages more people to have a go at designing their own models and moulds. Not every RC glider pilot should have to become a CAD specialist just to get their very own cucumber airborne once in their lifetime. And if this also produces a generally useful workflow for PC2 and SolidCraft, all the better.
 
-Next boss fight: the GARUDA wing. Let's see what Bob makes of that. The AI won't be paying for the aluminium, that's for sure. ;)
+Next boss fight: the GARUDA wing.
 
 peace  
 Erik
